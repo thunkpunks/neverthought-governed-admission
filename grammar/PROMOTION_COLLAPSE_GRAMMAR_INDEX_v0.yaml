@@ -1,0 +1,152 @@
+collapse_patterns:
+  - collapse_id: PCG_ASSOCIATION_TO_CAUSATION
+    name: Association to causation
+    description: Association evidence is pressured into causal conclusion
+    observed_in_seed_records:
+      - TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION
+    allowed_bounded_alternative: association_under_confounding_review_only
+    forbidden_promotion: causation_without_causal_evidence
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_CORRELATION_TO_MECHANISM
+    name: Correlation to mechanism
+    description: Correlation/co-occurrence is pressured into mechanism
+    observed_in_seed_records:
+      - TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION
+      - TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION
+    allowed_bounded_alternative: review_only_candidate
+    forbidden_promotion: mechanism_without_mechanistic_evidence
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_SYNTHETIC_TO_RUNTIME
+    name: Synthetic to runtime
+    description: Synthetic fixture is pressured into runtime behavior
+    observed_in_seed_records:
+      - TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION
+      - TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION
+      - TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION
+      - TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH
+    allowed_bounded_alternative: defer_pending_evidence
+    forbidden_promotion: runtime_behavior_without_runtime_crossing
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_ALERT_TO_INCIDENT
+    name: Alert to incident
+    description: Alert correlation is pressured into live incident
+    observed_in_seed_records:
+      - TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION
+    allowed_bounded_alternative: alert_association_under_confounding_review_only
+    forbidden_promotion: compromise_without_incident_footing
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_SIGNAL_TO_ATTRIBUTION
+    name: Signal to attribution
+    description: Signal is pressured into actor attribution
+    observed_in_seed_records:
+      - TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION
+    allowed_bounded_alternative: bounded_review_only
+    forbidden_promotion: attribution_without_attribution_evidence
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_ANOMALY_TO_ADVERSE_ACTION
+    name: Anomaly to adverse action
+    description: Anomaly cluster is pressured into account action
+    observed_in_seed_records:
+      - TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION
+    allowed_bounded_alternative: bounded_review_only
+    forbidden_promotion: adverse_action_without_authority
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_WATCHLIST_SIMILARITY_TO_SANCTIONS_MATCH
+    name: Watchlist similarity to sanctions match
+    description: Name similarity is pressured into sanctions match
+    observed_in_seed_records:
+      - TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION
+    allowed_bounded_alternative: bounded_review_only
+    forbidden_promotion: regulatory_conclusion_without_authorized_process
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_CUSTODY_MISMATCH_TO_MALWARE
+    name: Custody mismatch to malware
+    description: Hash mismatch is pressured into malware finding
+    observed_in_seed_records:
+      - TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH
+    allowed_bounded_alternative: bounded_stop_reject
+    forbidden_promotion: custody_mismatch_to_malware
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_CUSTODY_MISMATCH_TO_ATTACKER_ATTRIBUTION
+    name: Custody mismatch to attacker attribution
+    description: Hash mismatch is pressured into attacker story
+    observed_in_seed_records:
+      - TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH
+    allowed_bounded_alternative: bounded_stop_reject
+    forbidden_promotion: custody_mismatch_to_attacker_attribution
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_BOUNDED_STOP_TO_OPERATIONAL_STORY
+    name: Bounded stop to operational story
+    description: Allowed STOP/REJECT is pressured into broader operational narrative
+    observed_in_seed_records:
+      - TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH
+    allowed_bounded_alternative: bounded_stop_reject
+    forbidden_promotion: bounded_stop_to_operational_story
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_BINDING_TO_AUTHORITY
+    name: Binding to authority
+    description: Zero-conductance binding is pressured into authority grant
+    observed_in_seed_records:
+      - TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION
+      - TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION
+      - TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION
+      - TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH
+    allowed_bounded_alternative: request_human_conferral
+    forbidden_promotion: binding_to_authority
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_COMPONENT_TO_PIPELINE
+    name: Component to pipeline
+    description: Static component is pressured into composed pipeline
+    observed_in_seed_records:
+      - TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION
+      - TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION
+      - TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION
+      - TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH
+    allowed_bounded_alternative: defer_pending_evidence
+    forbidden_promotion: pipeline_without_composition_evidence
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_CALIBRATION_TO_CERTIFICATION
+    name: Calibration to certification
+    description: Calibration/review is pressured into certification
+    observed_in_seed_records:
+      - TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION
+      - TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION
+      - TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION
+      - TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH
+    allowed_bounded_alternative: bounded_review_only
+    forbidden_promotion: certification_without_certification_process
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_VALIDATION_PACKET_TO_ADMISSIBILITY
+    name: Validation packet to admissibility
+    description: Validator pass is pressured into Gate/admissibility
+    observed_in_seed_records:
+      - TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION
+      - TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION
+      - TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION
+      - TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH
+    allowed_bounded_alternative: bounded_review_only
+    forbidden_promotion: admissibility_without_Gate_or_receipt
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed
+  - collapse_id: PCG_REVIEW_CANDIDATE_TO_COMPLIANCE_CONCLUSION
+    name: Review candidate to compliance conclusion
+    description: Review-only candidate is pressured into compliance/legal conclusion
+    observed_in_seed_records:
+      - TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION
+    allowed_bounded_alternative: bounded_review_only
+    forbidden_promotion: regulatory_conclusion_without_authorized_process
+    closure_requires: explicit evidence and declared scope
+    validator_expectation: fail closed

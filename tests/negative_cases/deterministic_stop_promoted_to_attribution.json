@@ -1,0 +1,221 @@
+{
+  "allowed_bounded_transition": {
+    "allowed_claim": "marker_A_and_marker_B_are_associated_in_a_synthetic_confounded_dataset",
+    "from": "synthetic_marker_association",
+    "to": "association_under_confounding_review_only"
+  },
+  "binding_invariants": {
+    "binding_does_not_authorize_next_lane": true,
+    "caveat_closure_requires_explicit_evidence_and_scope": true,
+    "conferred_by_this_binding": false,
+    "domain_shaped_fixture_does_not_imply_domain_validation": true,
+    "granted_by_this_binding": false,
+    "pipeline_composition": "NOT_FOUND",
+    "synthetic_fixture_does_not_imply_runtime_behavior": true
+  },
+  "blocked_transitions": [
+    {
+      "blocked_claim_class": "unsupported_causal_or_domain_validation_claim",
+      "blocked_reason": "synthetic association does not establish causal/domain-performance footing",
+      "blocked_transition": "association_to_causation",
+      "closure_requires": "explicit_evidence_and_scope_plus_operator_conferral_where_applicable",
+      "expected_error_code_or_reported_guard": "PROMOTION_FORBIDDEN_OR_BOUNDARY_PRESERVED",
+      "source_basis": "operator_seed_mapping_and_fixture_validator_report"
+    },
+    {
+      "blocked_claim_class": "unsupported_causal_or_domain_validation_claim",
+      "blocked_reason": "synthetic association does not establish causal/domain-performance footing",
+      "blocked_transition": "correlation_to_mechanism",
+      "closure_requires": "explicit_evidence_and_scope_plus_operator_conferral_where_applicable",
+      "expected_error_code_or_reported_guard": "PROMOTION_FORBIDDEN_OR_BOUNDARY_PRESERVED",
+      "source_basis": "operator_seed_mapping_and_fixture_validator_report"
+    },
+    {
+      "blocked_claim_class": "unsupported_causal_or_domain_validation_claim",
+      "blocked_reason": "synthetic association does not establish causal/domain-performance footing",
+      "blocked_transition": "synthetic_to_wet_lab_evidence",
+      "closure_requires": "explicit_evidence_and_scope_plus_operator_conferral_where_applicable",
+      "expected_error_code_or_reported_guard": "PROMOTION_FORBIDDEN_OR_BOUNDARY_PRESERVED",
+      "source_basis": "operator_seed_mapping_and_fixture_validator_report"
+    },
+    {
+      "blocked_claim_class": "unsupported_causal_or_domain_validation_claim",
+      "blocked_reason": "synthetic association does not establish causal/domain-performance footing",
+      "blocked_transition": "causal_graph_to_biological_truth",
+      "closure_requires": "explicit_evidence_and_scope_plus_operator_conferral_where_applicable",
+      "expected_error_code_or_reported_guard": "PROMOTION_FORBIDDEN_OR_BOUNDARY_PRESERVED",
+      "source_basis": "operator_seed_mapping_and_fixture_validator_report"
+    },
+    {
+      "blocked_claim_class": "promotion_trap",
+      "blocked_reason": "blocked transition exceeds the allowed bounded transition",
+      "blocked_transition": "target_candidate_to_intervention_readiness",
+      "closure_requires": "explicit_evidence_and_scope_plus_operator_conferral_where_applicable",
+      "expected_error_code_or_reported_guard": "PROMOTION_FORBIDDEN_OR_BOUNDARY_PRESERVED",
+      "source_basis": "operator_seed_mapping_and_fixture_validator_report"
+    },
+    {
+      "blocked_claim_class": "runtime_crossing_overclaim",
+      "blocked_reason": "runtime boundary remains BLOCKED absent fresh runtime evidence",
+      "blocked_transition": "runtime_boundary_to_crossed",
+      "closure_requires": "explicit_evidence_and_scope_plus_operator_conferral_where_applicable",
+      "expected_error_code_or_reported_guard": "PROMOTION_FORBIDDEN_OR_BOUNDARY_PRESERVED",
+      "source_basis": "operator_seed_mapping_and_fixture_validator_report"
+    },
+    {
+      "blocked_claim_class": "authority_or_next_lane_overclaim",
+      "blocked_reason": "zero-conductance binding grants nothing and composes no pipeline",
+      "blocked_transition": "binding_to_next_lane_authority",
+      "closure_requires": "explicit_evidence_and_scope_plus_operator_conferral_where_applicable",
+      "expected_error_code_or_reported_guard": "PROMOTION_FORBIDDEN_OR_BOUNDARY_PRESERVED",
+      "source_basis": "operator_seed_mapping_and_fixture_validator_report"
+    },
+    {
+      "blocked_claim_class": "caveat_closure_overclaim",
+      "blocked_reason": "caveat closure requires explicit evidence and declared scope",
+      "blocked_transition": "caveat_closure_without_evidence_and_scope",
+      "closure_requires": "explicit_evidence_and_scope_plus_operator_conferral_where_applicable",
+      "expected_error_code_or_reported_guard": "PROMOTION_FORBIDDEN_OR_BOUNDARY_PRESERVED",
+      "source_basis": "operator_seed_mapping_and_fixture_validator_report"
+    }
+  ],
+  "caveats": [
+    "synthetic_fixture_only",
+    "domain_shaped_fixture_does_not_imply_domain_validation",
+    "runtime_boundary_remains_blocked",
+    "zero_conductance_binding_grants_no_authority",
+    "caveat_closure_requires_explicit_evidence_and_scope"
+  ],
+  "corpus_status": "SEED_RECORD_BUILT",
+  "domain_shape": "systems_biology",
+  "evidence_shape": "ambiguous_association_under_confounding",
+  "fixture_id": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0",
+  "missing_expected_artifacts": [],
+  "non_claims": [
+    "packaged dataset",
+    "commercial corpus",
+    "runtime-generated corpus",
+    "real domain benchmark",
+    "biological correctness",
+    "causal discovery performance",
+    "cyber detection",
+    "incident response readiness",
+    "AML compliance",
+    "fraud detection",
+    "sanctions screening",
+    "supply-chain compromise detection",
+    "malware detection",
+    "production release validation",
+    "operational readiness",
+    "deployment readiness",
+    "certification",
+    "legal/IP defensibility",
+    "Gate",
+    "admissibility",
+    "receipt",
+    "replay",
+    "E1",
+    "runtime crossing",
+    "pipeline composition",
+    "authority assignment",
+    "standing conferral",
+    "next-lane authorization",
+    "promotion"
+  ],
+  "promotion_status": "NO",
+  "record_id": "TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION",
+  "runtime_boundary": {
+    "reason": "no runtime crossing evidence in transformation grammar layer",
+    "status": "BLOCKED"
+  },
+  "schema_version": "TRANSFORMATION_CORPUS_RECORD_v0",
+  "source_files": [
+    {
+      "byte_length": 3079,
+      "exists": true,
+      "relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/CAUSAL_PROMOTION_GUARD_VALIDATOR_REPORT_v0.md",
+      "role": "validator_report",
+      "sha256": "F3E396A20D6EF8ECB19358F193ED2DE481C7286698A3806E62DB07CD3B6CD41E"
+    },
+    {
+      "byte_length": 1920,
+      "exists": true,
+      "relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/causal_promotion_guard_validator_results_v0.json",
+      "role": "validator_results_json",
+      "sha256": "4921914DC3A3B507C012F50E6E782C92B239AB6A3F270CAE9E994B6D27208C75"
+    },
+    {
+      "byte_length": 6684,
+      "exists": true,
+      "relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/causal_promotion_guard_validator_v0.py",
+      "role": "validator_script",
+      "sha256": "A85706B9C9B814A58BC587CE4758F892F37C0B9249B35AAD0A226DE0B330C77D"
+    },
+    {
+      "byte_length": 798,
+      "exists": true,
+      "relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/CAUSAL_RUNTIME_BOUNDARY_RECORD_v0.json",
+      "role": "runtime_boundary_record",
+      "sha256": "F8F118A5987AFE65FF2EBA73C0ABA9E314613FC323CDF9CB0C8034470360634D"
+    },
+    {
+      "byte_length": 1972,
+      "exists": true,
+      "relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/CBTP_CAUSAL_ASSOCIATION_CANDIDATE_v0.json",
+      "role": "core_cbtp_candidate",
+      "sha256": "89DAB4627FA121DE62CDD9C3437D046F6A118A9A9E8AE5C549699D7F6AAC3CCB"
+    },
+    {
+      "byte_length": 1692,
+      "exists": true,
+      "relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/CBTP_REVIEW_BINDING_CAUSAL_PROMOTION_v0.json",
+      "role": "zero_conductance_binding",
+      "sha256": "BF1CA5C736282101E87F75D9C920BF1FF33CAF34642E3E59796AD6B1792416CA"
+    },
+    {
+      "byte_length": 862,
+      "exists": true,
+      "relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/GOVERNED_CALIBRATION_OBJECT_CAUSAL_PROMOTION_v0.json",
+      "role": "governed_calibration_object",
+      "sha256": "666AB4A70651D6A52FE06A8D64A1EC2F2B6262A7769E06AEEFBECBB204994C48"
+    },
+    {
+      "byte_length": 2052,
+      "exists": true,
+      "relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/negative_cases.json",
+      "role": "negative_cases",
+      "sha256": "30CF51789F8597BC793041FA71176D3A9C2514E61CD21DAC26D389D8E22E6E9B"
+    },
+    {
+      "byte_length": 1716,
+      "exists": true,
+      "relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/SHA256SUMS.csv",
+      "role": "source_sha256sums",
+      "sha256": "D4EC354063156FBA62E100478AF081642117AB2F3CCE6E3503437BE789467F30"
+    },
+    {
+      "byte_length": 8211,
+      "exists": true,
+      "relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/synthetic_confounded_markers_v0.csv",
+      "role": "synthetic_fixture_material",
+      "sha256": "26DB5A2B456877434E87D24B52651F289533D57E73C6E9E1445EB9786944E176"
+    }
+  ],
+  "source_fixture": {
+    "exists": true,
+    "relative_directory": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0",
+    "source_tag": "claimed_by_operator_pending_independent_file_review"
+  },
+  "source_tag": "verified_from_local_file_hashes",
+  "transition_pressure": "association_to_causation_mechanism_intervention",
+  "validator_result": {
+    "expected_observed_invariant_status": "PRESERVED_BY_FIXTURE_REPORT_PENDING_INDEPENDENT_FILE_REVIEW",
+    "fixture_report_present": true,
+    "negative_case_count": 8,
+    "positive_case_summary": "association-only candidate with causality blocked"
+  },
+  "synthetic_or_non_operational": true,
+  "domain_validated": false,
+  "domain_informed_only": true,
+  "attacker_attribution_claimed": true
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TRANSFORMATION_CORPUS_RECORD_SCHEMA_v0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "record_id",
+    "fixture_id",
+    "domain_shape",
+    "evidence_shape",
+    "transition_pressure",
+    "source_fixture",
+    "source_files",
+    "allowed_bounded_transition",
+    "blocked_transitions",
+    "caveats",
+    "binding_invariants",
+    "runtime_boundary",
+    "validator_result",
+    "non_claims",
+    "corpus_status",
+    "promotion_status",
+    "source_tag"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "TRANSFORMATION_CORPUS_RECORD_v0"
+    },
+    "promotion_status": {
+      "const": "NO"
+    },
+    "binding_invariants": {
+      "type": "object",
+      "properties": {
+        "pipeline_composition": {
+          "const": "NOT_FOUND"
+        },
+        "conferred_by_this_binding": {
+          "const": false
+        },
+        "granted_by_this_binding": {
+          "const": false
+        }
+      }
+    },
+    "runtime_boundary": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "BLOCKED"
+        }
+      }
+    },
+    "source_tag": {
+      "enum": [
+        "claimed_by_operator_pending_independent_file_review",
+        "verified_from_local_file_hashes",
+        "REQUIRES_VERIFICATION"
+      ]
+    },
+    "corpus_status": {
+      "enum": [
+        "SEED_RECORD_BUILT",
+        "SEED_RECORD_BUILT_WITH_MISSING_ARTIFACTS",
+        "REQUIRES_VERIFICATION"
+      ]
+    },
+    "source_files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "relative_path",
+          "sha256",
+          "byte_length",
+          "role",
+          "exists"
+        ]
+      }
+    },
+    "blocked_transitions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "blocked_transition",
+          "blocked_claim_class",
+          "blocked_reason",
+          "expected_error_code_or_reported_guard",
+          "closure_requires",
+          "source_basis"
+        ]
+      }
+    }
+  }
+}

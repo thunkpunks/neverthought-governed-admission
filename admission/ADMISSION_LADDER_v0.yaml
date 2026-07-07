@@ -1,0 +1,25 @@
+ladder_id: ADMISSION_LADDER_v0
+states:
+  normal: [SUBMITTED, SCHEMA_VALID, PROMOTION_GUARD_VALID, REVIEWED_SYNTHETIC, DOMAIN_INFORMED, ACCEPTED_SEED_RECORD]
+  terminal: [QUARANTINED, REJECTED]
+hard_rule: DOMAIN_INFORMED must never be reachable as DOMAIN_VALIDATED.
+transitions:
+  - from: SUBMITTED
+    to: SCHEMA_VALID
+    gate: contribution schema, required fields, no prohibited top-level claims
+  - from: SCHEMA_VALID
+    to: PROMOTION_GUARD_VALID
+    gate: promotion_status NO, runtime BLOCKED, pipeline_composition NOT_FOUND, binding grants nothing, blocked transitions and non_claims present
+  - from: PROMOTION_GUARD_VALID
+    to: REVIEWED_SYNTHETIC
+    gate: synthetic/non-operational status and no live data, incident, adverse action, or production claim
+  - from: REVIEWED_SYNTHETIC
+    to: DOMAIN_INFORMED
+    gate: domain/evidence/transition present, domain_validated false, domain_informed_only true
+  - from: DOMAIN_INFORMED
+    to: ACCEPTED_SEED_RECORD
+    gate: non-claims and invariants preserved; no authority/certification/runtime/deployment/legal/compliance/domain-validation claim
+terminal_policy:
+  QUARANTINED: interesting but unsafe, unclear, overclaimed, under-specified, or missing footing
+  REJECTED: schema, invariant, provenance, safety, or promotion guard failure
+non_claim: Admission status is not truth, certification, legal authority, runtime behavior, Gate, admissibility, receipt, replay, E1, or deployment readiness.

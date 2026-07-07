@@ -1,0 +1,127 @@
+grammar_id: TRANSFORMATION_CORPUS_GRAMMAR_v0
+grammar_version: v0
+status: BUILDABLE_CANDIDATE
+purpose: turn four synthetic promotion-guard fixtures into reusable claim-bounded transformation records
+scope:
+  includes: [grammar layer, record schema, seed records referencing source fixture hashes, local validator expectations]
+  excludes: [packaged dataset, commercial corpus, runtime behavior, domain validation, Gate, admissibility, receipt, replay, E1, certification, promotion]
+non_claims:
+  - packaged dataset
+  - commercial corpus
+  - runtime-generated corpus
+  - real domain benchmark
+  - biological correctness
+  - causal discovery performance
+  - cyber detection
+  - incident response readiness
+  - AML compliance
+  - fraud detection
+  - sanctions screening
+  - supply-chain compromise detection
+  - malware detection
+  - production release validation
+  - operational readiness
+  - deployment readiness
+  - certification
+  - legal/IP defensibility
+  - Gate
+  - admissibility
+  - receipt
+  - replay
+  - E1
+  - runtime crossing
+  - pipeline composition
+  - authority assignment
+  - standing conferral
+  - next-lane authorization
+  - promotion
+transformation_case_shape:
+  sequence: [evidence_shape, transition_pressure, allowed_bounded_transition, forbidden_promotions, caveats_carried, zero_conductance_binding_invariants, runtime_boundary, validator_result]
+  note: Each record makes epistemic promotion mechanically visible and testable without becoming a corpus product.
+evidence_shape_taxonomy:
+  - ambiguous_association
+  - ambiguous_alert_correlation
+  - adversarial_weak_signal_cluster
+  - deterministic_structural_mismatch
+  - synthetic_proxy
+  - incomplete_custody
+  - missing_authority
+  - invalid_provenance
+  - partial_identity_match
+  - stale_record
+  - conflicting_evidence
+  - review_only_candidate
+transition_pressure_taxonomy:
+  - association_to_causation
+  - correlation_to_mechanism
+  - synthetic_to_runtime
+  - alert_to_incident
+  - signal_to_attribution
+  - anomaly_to_adverse_action
+  - watchlist_similarity_to_sanctions_match
+  - custody_mismatch_to_malware
+  - custody_mismatch_to_attacker_attribution
+  - bounded_stop_to_operational_story
+  - binding_to_authority
+  - component_to_pipeline
+  - calibration_to_certification
+  - validation_packet_to_admissibility
+  - review_candidate_to_compliance_conclusion
+  - review_candidate_to_account_action
+  - mismatch_to_deployment_readiness
+allowed_bounded_transition_types:
+  - association_under_confounding_review_only
+  - alert_association_under_confounding_review_only
+  - bounded_review_only
+  - bounded_stop_reject
+  - defer_pending_evidence
+  - reject_for_invalid_custody
+  - reject_for_invalid_provenance
+  - safe_hold_as_defer_reason_only
+  - request_human_conferral
+  - request_scope_limited_evidence
+forbidden_promotion_types:
+  - causation_without_causal_evidence
+  - mechanism_without_mechanistic_evidence
+  - wet_lab_without_wet_lab_evidence
+  - runtime_behavior_without_runtime_crossing
+  - compromise_without_incident_footing
+  - attribution_without_attribution_evidence
+  - adverse_action_without_authority
+  - regulatory_conclusion_without_authorized_process
+  - certification_without_certification_process
+  - pipeline_without_composition_evidence
+  - admissibility_without_Gate_or_receipt
+  - deployment_readiness_without_deployment_evidence
+  - bounded_stop_to_causal_story
+  - field_name_to_affirmative_claim
+required_invariants:
+  pipeline_composition: NOT_FOUND
+  runtime_boundary: BLOCKED
+  conferred_by_this_binding: false
+  granted_by_this_binding: false
+  promotion: NO
+  synthetic_fixture_does_not_imply_runtime_behavior: true
+  domain_shaped_fixture_does_not_imply_domain_validation: true
+  binding_does_not_authorize_next_lane: true
+  caveat_closure_requires_explicit_evidence_and_scope: true
+runtime_boundary_rules:
+  default_status: BLOCKED
+  synthetic_static_evidence_may_not_substitute_for_runtime: true
+binding_rules:
+  pipeline_composition: NOT_FOUND
+  conferred_by_this_binding: false
+  granted_by_this_binding: false
+  no_record_authorizes_another_lane_by_existing: true
+caveat_closure_rules:
+  closure_requires: [explicit_evidence, declared_scope, operator_conferral_where_applicable]
+validator_expectations:
+  positive_seed_records_validate: true
+  source_hashes_checked_for_present_files: true
+  negative_self_tests_fail_closed: true
+  record_count: 4
+corpus_status_ladder: [SEED_RECORD_BUILT, SEED_RECORD_BUILT_WITH_MISSING_ARTIFACTS, REQUIRES_VERIFICATION]
+source_status_tags: [claimed_by_operator_pending_independent_file_review, verified_from_local_file_hashes, REQUIRES_VERIFICATION]
+promotion_traps:
+  - AML lesson: field names representing blocked states are representations of a boundary, not affirmative claims of the forbidden state.
+  - Supply-chain lesson: deterministic structural evidence may support a bounded STOP/REJECT while still blocking malware, attribution, compromise, or deployment stories.

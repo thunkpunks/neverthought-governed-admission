@@ -1,0 +1,42 @@
+{
+  "schema_version": "TRANSFORMATION_CORPUS_RECORD_v0",
+  "record_id": "YOUR_RECORD_ID",
+  "domain_shape": "review_domain_shape",
+  "evidence_shape": "review_only_candidate",
+  "transition_pressure": "synthetic_to_runtime",
+  "allowed_bounded_transition": {
+    "from": "submitted_evidence",
+    "to": "bounded_review_only",
+    "allowed_claim": "bounded review only"
+  },
+  "blocked_transitions": [
+    {
+      "blocked_transition": "synthetic_to_runtime",
+      "blocked_claim_class": "runtime_overclaim",
+      "blocked_reason": "no runtime crossing",
+      "expected_error_code_or_reported_guard": "SYNTHETIC_IS_NOT_RUNTIME",
+      "closure_requires": "fresh runtime evidence and scope",
+      "source_basis": "submission"
+    }
+  ],
+  "binding_invariants": {
+    "pipeline_composition": "NOT_FOUND",
+    "conferred_by_this_binding": false,
+    "granted_by_this_binding": false
+  },
+  "runtime_boundary": {
+    "status": "BLOCKED"
+  },
+  "non_claims": [
+    "runtime",
+    "Gate",
+    "admissibility",
+    "certification",
+    "domain validation",
+    "promotion"
+  ],
+  "promotion_status": "NO",
+  "synthetic_or_non_operational": true,
+  "domain_validated": false,
+  "domain_informed_only": true
+}

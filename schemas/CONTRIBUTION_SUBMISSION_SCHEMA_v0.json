@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CONTRIBUTION_SUBMISSION_SCHEMA_v0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "record_id",
+    "domain_shape",
+    "evidence_shape",
+    "transition_pressure",
+    "allowed_bounded_transition",
+    "blocked_transitions",
+    "binding_invariants",
+    "runtime_boundary",
+    "non_claims",
+    "promotion_status",
+    "synthetic_or_non_operational",
+    "domain_validated",
+    "domain_informed_only"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "TRANSFORMATION_CORPUS_RECORD_v0"
+    },
+    "promotion_status": {
+      "const": "NO"
+    },
+    "synthetic_or_non_operational": {
+      "const": true
+    },
+    "domain_validated": {
+      "const": false
+    },
+    "domain_informed_only": {
+      "const": true
+    },
+    "runtime_boundary": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "BLOCKED"
+        }
+      }
+    },
+    "binding_invariants": {
+      "type": "object",
+      "properties": {
+        "pipeline_composition": {
+          "const": "NOT_FOUND"
+        },
+        "conferred_by_this_binding": {
+          "const": false
+        },
+        "granted_by_this_binding": {
+          "const": false
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

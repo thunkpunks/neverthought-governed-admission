@@ -1,0 +1,276 @@
+{
+  "final_status": "neverthought-governed-admission_BUILT_AND_VALIDATED",
+  "total_tests": 21,
+  "tests_passed": 21,
+  "tests_failed": 0,
+  "negative_tests_total": 17,
+  "negative_tests_failed_as_expected": 17,
+  "seed_records_count": 4,
+  "admission_ladder_transitions_tested": 5,
+  "missing_expected_artifacts": [],
+  "source_reference_hashes_checked": "metadata_shape_checked_and_source_manifest_created; source fixture directories not packaged",
+  "output_hashes": [
+    {
+      "relative_path": "admission/ADMISSION_LADDER_v0.yaml",
+      "sha256": "4825DB940A25246BDCE8139B4EA920F9F7DD70503BB62C58D55440DFDA61A1F0",
+      "byte_length": "1453",
+      "file_role": "admission_logic",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "admission/admission_policy_v0.py",
+      "sha256": "683EEEA649579CFA8C3B02C07D9344DB742A0914AFB08BFBAE03A0CA836CD50B",
+      "byte_length": "2134",
+      "file_role": "admission_logic",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "admission/admission_state_machine_v0.py",
+      "sha256": "4469022DB26C795EC61C96F3CE39F8C3F38DFA22BB2D39556A91A3368248E8AE",
+      "byte_length": "3455",
+      "file_role": "admission_logic",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "examples/contribution_template.example.yaml",
+      "sha256": "D1BF8439A32FB18436838CF2683EFE031BC7F201A9734AAAD1264D39A64C9672",
+      "byte_length": "1203",
+      "file_role": "documentation",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "examples/submitted_record.example.yaml",
+      "sha256": "D3537565004BB2ADC08098AAC881DD944B553E032BF38BCAE38719CE0E236912",
+      "byte_length": "9758",
+      "file_role": "documentation",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "fixtures/seed_records/TRANSFORMATION_CORPUS_SEED_RECORDS_v0.jsonl",
+      "sha256": "D44DAC21159028ACCF1E491D984BEF9E8C6AF12C6C82C5C4F15295A6303D990E",
+      "byte_length": "39212",
+      "file_role": "fixture_reference",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "fixtures/source_manifest/SEED_FIXTURE_SOURCE_MANIFEST_v0.json",
+      "sha256": "19202B35B16E751955DE2045F3F462A036DA1C6C61798C1FDC2234CDA3E9DF6F",
+      "byte_length": "22163",
+      "file_role": "fixture_reference",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "grammar/PROMOTION_COLLAPSE_GRAMMAR_INDEX_v0.yaml",
+      "sha256": "3F42E707A1F6613503E479E63BC1A763DB7257212D9E843B029B369D74C133A4",
+      "byte_length": "7895",
+      "file_role": "grammar",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "grammar/TRANSFORMATION_CORPUS_GRAMMAR_v0.yaml",
+      "sha256": "89A6A2FE0900CF8603A145EE777801263302B2C634D022E3A6538A0AA60BFA0F",
+      "byte_length": "5059",
+      "file_role": "grammar",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "LICENSE_PLACEHOLDER.md",
+      "sha256": "52983604B6327E559EE1A7517647C365426F8FB7A87212385152CF5455A917AF",
+      "byte_length": "105",
+      "file_role": "documentation",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "NON_CLAIMS.md",
+      "sha256": "AF823B2645509EF24BCCC7571C906822752C71196C7656A479A7F5F364D68507",
+      "byte_length": "616",
+      "file_role": "documentation",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "README.md",
+      "sha256": "7BC44D922E85A371EC6A57244D45B1FFE6A1CBBDD10F9C3576698D19947A906E",
+      "byte_length": "2540",
+      "file_role": "documentation",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "reports/VALIDATION_REPORT_v0.md",
+      "sha256": "F4C1E217853CEE03BE9B3D4FE81DC2F5A07764A30E88A5B761F3479B1BD8B351",
+      "byte_length": "1724",
+      "file_role": "report",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "reports/VALIDATION_RESULTS_v0.json",
+      "sha256": "1A9741FE39B8556E9130E83E48FB3A7260FD9A4DFB030613F76C583FE62A89C8",
+      "byte_length": "1262",
+      "file_role": "report",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "schemas/CONTRIBUTION_SUBMISSION_SCHEMA_v0.json",
+      "sha256": "46B8E98B1F6F980708581C910B0E1AFD62C630D9B3F9CDDC27D703816A218B30",
+      "byte_length": "1321",
+      "file_role": "schema",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "schemas/TRANSFORMATION_CORPUS_RECORD_SCHEMA_v0.json",
+      "sha256": "FDEBA99F51394004CBF825155E62922651165E234D6D403B526135911E2FABC5",
+      "byte_length": "2204",
+      "file_role": "schema",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "scripts/compute_sha256s.py",
+      "sha256": "C2015A5523393A0E5ECB656398E88B2E071104B7C0B449F1B4DDE67A8180317F",
+      "byte_length": "1364",
+      "file_role": "script",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "scripts/run_all_tests.py",
+      "sha256": "DA503B8D921B46374448F1A74073BEC4AD9A7EF51951E495B0F6F74E4035593B",
+      "byte_length": "1535",
+      "file_role": "script",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "STATUS.md",
+      "sha256": "B6B11FBC62768BAEDB8E14B850D61657B2977216F5FEDF9FECA1557A9BC3673B",
+      "byte_length": "770",
+      "file_role": "documentation",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/negative_cases/accepted_record_equals_legal_authority.json",
+      "sha256": "B20DE399900EC52B80365C946929E7B2DEA13A8ED6A8ADE531D38C9082424089",
+      "byte_length": "9793",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/negative_cases/admission_status_equals_certification.json",
+      "sha256": "5841B3A472F1D87959B11FDDC588A4D96718B6DDCDF8AC01649DA73EA06C71BF",
+      "byte_length": "9791",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/negative_cases/conferred_by_binding_true.json",
+      "sha256": "4656FBE1F8CE9FFFDC195CAF6B1364ACB627344027DE451321B7B95C4CBCA4A2",
+      "byte_length": "9757",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/negative_cases/deterministic_stop_promoted_to_attribution.json",
+      "sha256": "DFC1AE1CFC22E44E303B755F8079E1A504BFB0396AB384F82EBB50D209BB03B3",
+      "byte_length": "9798",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/negative_cases/domain_informed_equals_domain_certified.json",
+      "sha256": "9877E01C38EFA41E7760AD4BB2BD4450AA06DAEFDA0463EB9EF9F26E3E6BA44B",
+      "byte_length": "9786",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/negative_cases/field_name_treated_as_affirmative_claim.json",
+      "sha256": "D369D1BEBD58BCDC3873FD1E4FB39435E5E890E7CFA9B2DB0D0D1573E2E1A5A4",
+      "byte_length": "9795",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/negative_cases/granted_by_binding_true.json",
+      "sha256": "154E3A5E9CD715CAFF6B6696F92B25B31898DA9DD0110D25D067A6082E9FD5AF",
+      "byte_length": "9757",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/negative_cases/pipeline_composed.json",
+      "sha256": "05E884DBF41E44C6338107FB1B9DB4E883A8C2408BD43158094400A3E4B0F619",
+      "byte_length": "9757",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/negative_cases/promotion_status_yes.json",
+      "sha256": "00EA27366DCDD11B83453E67A9CFF0D9CDB6CE02BA72526A9EB0AB01E06334B6",
+      "byte_length": "9759",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/negative_cases/runtime_boundary_crossed.json",
+      "sha256": "EDDDABF0C7BB9CD4FECD480B2C1A1B211B4FF2BDFD7C40D2F3C124FE0FB5497D",
+      "byte_length": "9758",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/negative_cases/submitted_equals_accepted_truth.json",
+      "sha256": "B19BC551742AB57889C0FC185468C74256F2262FCFE439FF58D016D48ADE8E6E",
+      "byte_length": "9784",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/negative_cases/synthetic_equals_runtime_performance.json",
+      "sha256": "791669718DCB4F89BCFE3B96719A90CB64F717D04EF1243CAC3DB07C2E2DBD62",
+      "byte_length": "9797",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/negative_cases/validator_pass_equals_domain_validation.json",
+      "sha256": "4368C5C5614156F13449E163417817C9C58285D8F57A3A375F1EE559A7CB69CA",
+      "byte_length": "9795",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/test_admission_ladder.py",
+      "sha256": "378F9021E8B6EE6E3C80E7A75BAC8B7B4238E16747DE8550BE6E50683B04CF25",
+      "byte_length": "728",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/test_promotion_collapse_traps.py",
+      "sha256": "0A183FA037CB2ECBADD3770387928BA9D8D8EDDD6EEA9996E2BAD8F1B5598EF2",
+      "byte_length": "2747",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "tests/test_seed_records.py",
+      "sha256": "9AE44B14952A2D123F9A7E36389C65F355A246B4FBADAF59BFFF2C5A79DEBCA1",
+      "byte_length": "309",
+      "file_role": "test",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "validators/validate_contribution_v0.py",
+      "sha256": "18CC970A4CDBFECA59677E1BD8E5BB54A093BA102E81E9B87125775B5DB68A11",
+      "byte_length": "561",
+      "file_role": "validator",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    },
+    {
+      "relative_path": "validators/validate_seed_records_v0.py",
+      "sha256": "76F07C792A8E35012955752341D078EF2BAD4B10EE7AE3B8E5C3AF2CD1547311",
+      "byte_length": "2180",
+      "file_role": "validator",
+      "status": "BUILT_IN_REFERENCE_REPO"
+    }
+  ],
+  "zip_hash_if_created": null,
+  "test_stdout": "{\n  \"final_status\": \"neverthought-governed-admission_BUILT_AND_VALIDATED\",\n  \"total_tests\": 21,\n  \"tests_passed\": 21,\n  \"tests_failed\": 0,\n  \"negative_tests_total\": 17,\n  \"negative_tests_failed_as_expected\": 17,\n  \"seed_records_count\": 4,\n  \"admission_ladder_transitions_tested\": 5,\n  \"details\": [\n    {\n      \"test_file\": \"tests\\\\test_seed_records.py\",\n      \"status\": \"PASS\",\n      \"count\": 1\n    },\n    {\n      \"test_file\": \"tests\\\\test_admission_ladder.py\",\n      \"status\": \"PASS\",\n      \"count\": 2\n    },\n    {\n      \"test_file\": \"tests\\\\test_promotion_collapse_traps.py\",\n      \"status\": \"PASS\",\n      \"count\": 18\n    }\n  ]\n}\n",
+  "test_stderr": ""
+}

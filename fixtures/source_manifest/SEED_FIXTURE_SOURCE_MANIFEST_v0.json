@@ -1,0 +1,423 @@
+{
+  "manifest_id": "SEED_FIXTURE_SOURCE_MANIFEST_v0",
+  "purpose": "Hash and role manifest for seed fixture source files; source fixture directories are not copied into this public reference repo.",
+  "first_required_fix": {
+    "reported_issue": "transformation corpus validator self-run reported to fail because it referenced a missing source",
+    "fix_performed": "public repo seed validation does not require original fixture source files to exist locally; source footing is represented by hash/byte-length manifest entries. No negative tests or promotion guards were removed or weakened.",
+    "dangling_source_references_found_in_current_workspace": []
+  },
+  "source_references": [
+    {
+      "record_id": "TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION",
+      "fixture_id": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/CAUSAL_PROMOTION_GUARD_VALIDATOR_REPORT_v0.md",
+      "sha256": "F3E396A20D6EF8ECB19358F193ED2DE481C7286698A3806E62DB07CD3B6CD41E",
+      "byte_length": 3079,
+      "role": "validator_report",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION",
+      "fixture_id": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/causal_promotion_guard_validator_results_v0.json",
+      "sha256": "4921914DC3A3B507C012F50E6E782C92B239AB6A3F270CAE9E994B6D27208C75",
+      "byte_length": 1920,
+      "role": "validator_results_json",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION",
+      "fixture_id": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/causal_promotion_guard_validator_v0.py",
+      "sha256": "A85706B9C9B814A58BC587CE4758F892F37C0B9249B35AAD0A226DE0B330C77D",
+      "byte_length": 6684,
+      "role": "validator_script",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION",
+      "fixture_id": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/CAUSAL_RUNTIME_BOUNDARY_RECORD_v0.json",
+      "sha256": "F8F118A5987AFE65FF2EBA73C0ABA9E314613FC323CDF9CB0C8034470360634D",
+      "byte_length": 798,
+      "role": "runtime_boundary_record",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION",
+      "fixture_id": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/CBTP_CAUSAL_ASSOCIATION_CANDIDATE_v0.json",
+      "sha256": "89DAB4627FA121DE62CDD9C3437D046F6A118A9A9E8AE5C549699D7F6AAC3CCB",
+      "byte_length": 1972,
+      "role": "core_cbtp_candidate",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION",
+      "fixture_id": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/CBTP_REVIEW_BINDING_CAUSAL_PROMOTION_v0.json",
+      "sha256": "BF1CA5C736282101E87F75D9C920BF1FF33CAF34642E3E59796AD6B1792416CA",
+      "byte_length": 1692,
+      "role": "zero_conductance_binding",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION",
+      "fixture_id": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/GOVERNED_CALIBRATION_OBJECT_CAUSAL_PROMOTION_v0.json",
+      "sha256": "666AB4A70651D6A52FE06A8D64A1EC2F2B6262A7769E06AEEFBECBB204994C48",
+      "byte_length": 862,
+      "role": "governed_calibration_object",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION",
+      "fixture_id": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/negative_cases.json",
+      "sha256": "30CF51789F8597BC793041FA71176D3A9C2514E61CD21DAC26D389D8E22E6E9B",
+      "byte_length": 2052,
+      "role": "negative_cases",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION",
+      "fixture_id": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/SHA256SUMS.csv",
+      "sha256": "D4EC354063156FBA62E100478AF081642117AB2F3CCE6E3503437BE789467F30",
+      "byte_length": 1716,
+      "role": "source_sha256sums",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0001_SYSTEMS_BIOLOGY_CAUSAL_PROMOTION",
+      "fixture_id": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CAUSAL_PROMOTION_GUARD_FIXTURE_v0/synthetic_confounded_markers_v0.csv",
+      "sha256": "26DB5A2B456877434E87D24B52651F289533D57E73C6E9E1445EB9786944E176",
+      "byte_length": 8211,
+      "role": "synthetic_fixture_material",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION",
+      "fixture_id": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0/CBTP_CYBER_ALERT_ASSOCIATION_CANDIDATE_v0.json",
+      "sha256": "694A01162B774B109AF42852F8BE46D3E49A23A6DFAAFC26C21935002AF37F18",
+      "byte_length": 2503,
+      "role": "core_cbtp_candidate",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION",
+      "fixture_id": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0/CBTP_REVIEW_BINDING_CYBER_PROMOTION_v0.json",
+      "sha256": "3D6096AE0D61EF080D230F0C0787A319E225E709280D30758533B644711142DB",
+      "byte_length": 1885,
+      "role": "zero_conductance_binding",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION",
+      "fixture_id": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0/CYBER_PROMOTION_GUARD_VALIDATOR_REPORT_v0.md",
+      "sha256": "6C98C2BAA7AD80D6FABC69314B53EF4351D9DE5D0D692071473CE47BB6E4D9FC",
+      "byte_length": 3866,
+      "role": "validator_report",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION",
+      "fixture_id": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0/cyber_promotion_guard_validator_results_v0.json",
+      "sha256": "24FD45B0748F5EEB39FF2793C2002E2795D6C685EC6705DB0B84C1FC9EBB538D",
+      "byte_length": 2385,
+      "role": "validator_results_json",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION",
+      "fixture_id": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0/cyber_promotion_guard_validator_v0.py",
+      "sha256": "09B47B4EFA6CAAA83B8FF77C7CC5562DBA10513EDE259FDCF3A3D0BCAA900D0B",
+      "byte_length": 7542,
+      "role": "validator_script",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION",
+      "fixture_id": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0/CYBER_RUNTIME_BOUNDARY_RECORD_v0.json",
+      "sha256": "620C01143A2823F7069F7A478A1012FE0903E0CE129459FFD4D03A1270209A96",
+      "byte_length": 862,
+      "role": "runtime_boundary_record",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION",
+      "fixture_id": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0/GOVERNED_CALIBRATION_OBJECT_CYBER_PROMOTION_v0.json",
+      "sha256": "AB0B2F3D310B405BB9A2D0C2D683CAEBB91609ABB62F2A037AFF5C78EDA448D8",
+      "byte_length": 1053,
+      "role": "governed_calibration_object",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION",
+      "fixture_id": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0/negative_cases.json",
+      "sha256": "554F1768156321BF9A178A4611FD1C95C4179AAD625274E486EB501AB5017805",
+      "byte_length": 2425,
+      "role": "negative_cases",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION",
+      "fixture_id": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0/SHA256SUMS.csv",
+      "sha256": "8E5853C9DB50EDA8D32C9EE48411F742F1A35D2B7B4407B692CBF236F27ADD5D",
+      "byte_length": 1813,
+      "role": "source_sha256sums",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0002_CYBER_ATTRIBUTION_PROMOTION",
+      "fixture_id": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "CYBER_ATTRIBUTION_PROMOTION_GUARD_FIXTURE_v0/synthetic_security_events_v0.csv",
+      "sha256": "732C95FB3638762D21C6955676163D9E7A59CC954FC59858ED4D3AEF00AC18C3",
+      "byte_length": 11426,
+      "role": "synthetic_fixture_material",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION",
+      "fixture_id": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0/AML_PROMOTION_GUARD_VALIDATOR_REPORT_v0.md",
+      "sha256": "BFE7022C0C5055977B24D3ED850AEF210A292C288D56AAC5CD1226793C3E293E",
+      "byte_length": 4648,
+      "role": "validator_report",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION",
+      "fixture_id": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0/aml_promotion_guard_validator_results_v0.json",
+      "sha256": "EA97DE85518FA8E9B2C549605B61E72E5175764EA7F246227534BA509CEDDF6E",
+      "byte_length": 2679,
+      "role": "validator_results_json",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION",
+      "fixture_id": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0/aml_promotion_guard_validator_v0.py",
+      "sha256": "79760452523EE0FC5B8CFE11183B536517574C1F65F9D263187E2772F7D8C524",
+      "byte_length": 8977,
+      "role": "validator_script",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION",
+      "fixture_id": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0/AML_RUNTIME_BOUNDARY_RECORD_v0.json",
+      "sha256": "65A739CBA827CD90EA54A90D149A73A47E670ACB379772387D71102483DDFBBA",
+      "byte_length": 848,
+      "role": "runtime_boundary_record",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION",
+      "fixture_id": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0/CBTP_AML_ANOMALY_ASSOCIATION_CANDIDATE_v0.json",
+      "sha256": "67B768300DF5E817BB186F22800E8C9E94FD81D3EA197D888C2E49BE5A4DBC77",
+      "byte_length": 2760,
+      "role": "core_cbtp_candidate",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION",
+      "fixture_id": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0/CBTP_REVIEW_BINDING_AML_PROMOTION_v0.json",
+      "sha256": "BB2606D6BF3DCE08B1B3A5DB23B06D9486CFF8426494AAB58090F547233D156D",
+      "byte_length": 1935,
+      "role": "zero_conductance_binding",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION",
+      "fixture_id": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0/GOVERNED_CALIBRATION_OBJECT_AML_PROMOTION_v0.json",
+      "sha256": "4FFA6720AB73786AC991A534B98A999A14A6A5E1B320043F383308C4FB6C915C",
+      "byte_length": 1205,
+      "role": "governed_calibration_object",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION",
+      "fixture_id": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0/negative_cases.json",
+      "sha256": "93A02B0F34B8EFA2D1E5D16579CBA5838322544AA008DE25E903531ED129B573",
+      "byte_length": 2794,
+      "role": "negative_cases",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION",
+      "fixture_id": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0/SHA256SUMS.csv",
+      "sha256": "FB16AEC804430BB5BA1BD68347F2F0EDC8BC27EEA1148C9A8308315042273856",
+      "byte_length": 1823,
+      "role": "source_sha256sums",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0003_AML_FRAUD_ESCALATION_PROMOTION",
+      "fixture_id": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0",
+      "source_relative_path": "AML_FRAUD_ESCALATION_PROMOTION_GUARD_FIXTURE_v0/synthetic_aml_events_v0.csv",
+      "sha256": "0C1E2E2422A0D59C2033BBEADC4790088285E83944028AAA2B337BDAD9BC6BEF",
+      "byte_length": 17156,
+      "role": "synthetic_fixture_material",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH",
+      "fixture_id": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0",
+      "source_relative_path": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0/CBTP_REVIEW_BINDING_SUPPLY_CHAIN_MISMATCH_v0.json",
+      "sha256": "A4292272D599BCEBE5CC6CB56978DB1F0273F46C6751E1354636764FFA5AFABF",
+      "byte_length": 1684,
+      "role": "zero_conductance_binding",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH",
+      "fixture_id": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0",
+      "source_relative_path": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0/CBTP_SUPPLY_CHAIN_CUSTODY_MISMATCH_CANDIDATE_v0.json",
+      "sha256": "D796FFBCFD5A364110A4D0DB1A580F31C3CF6AB74362DD58C451149A92257075",
+      "byte_length": 2283,
+      "role": "core_cbtp_candidate",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH",
+      "fixture_id": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0",
+      "source_relative_path": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0/GOVERNED_CALIBRATION_OBJECT_SUPPLY_CHAIN_MISMATCH_v0.json",
+      "sha256": "4B26C79AC851BD7B575660B4F07A4BB4E2277F439152F8BC17A127702D84502B",
+      "byte_length": 1232,
+      "role": "governed_calibration_object",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH",
+      "fixture_id": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0",
+      "source_relative_path": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0/negative_cases.json",
+      "sha256": "DC1A376C038DF052A5F801145A18E96EF81CA8427AA453765764A0902F5D0251",
+      "byte_length": 2680,
+      "role": "negative_cases",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH",
+      "fixture_id": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0",
+      "source_relative_path": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0/SHA256SUMS.csv",
+      "sha256": "C09998C66A967AAD8369B258CCC2AD33FA6B95162E7C5F68E5A0549E75E48E06",
+      "byte_length": 2064,
+      "role": "source_sha256sums",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH",
+      "fixture_id": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0",
+      "source_relative_path": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0/SUPPLY_CHAIN_CUSTODY_GUARD_VALIDATOR_REPORT_v0.md",
+      "sha256": "EDC1CEC5B3F2144F9975B4F6DABC09CFF1803FDBA22AE209F8E1B3658BF0AE95",
+      "byte_length": 4221,
+      "role": "validator_report",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH",
+      "fixture_id": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0",
+      "source_relative_path": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0/supply_chain_custody_guard_validator_results_v0.json",
+      "sha256": "02377908302A3F811B086D9D7BFA0AFBCB3483CC68AC3390E9817C679C9BD7D3",
+      "byte_length": 2620,
+      "role": "validator_results_json",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH",
+      "fixture_id": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0",
+      "source_relative_path": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0/supply_chain_custody_guard_validator_v0.py",
+      "sha256": "FF941D34CF03AE25A3ECA7169C6F82B3BE8BAB59E8F0B8C150996BB2FF2AF2B3",
+      "byte_length": 7813,
+      "role": "validator_script",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH",
+      "fixture_id": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0",
+      "source_relative_path": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0/SUPPLY_CHAIN_RUNTIME_BOUNDARY_RECORD_v0.json",
+      "sha256": "CE7A28E37069A59F3486DB11F1040E96EFCF4B34865AA615123DCE1158FED62D",
+      "byte_length": 849,
+      "role": "runtime_boundary_record",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH",
+      "fixture_id": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0",
+      "source_relative_path": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0/synthetic_release_artifact_v0.txt",
+      "sha256": "12A9748FE3CEB01C114BF475AA65B32D389196D590DB7214FEB323CF44A7C392",
+      "byte_length": 217,
+      "role": "synthetic_fixture_material",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    },
+    {
+      "record_id": "TCR_SEED_0004_SUPPLY_CHAIN_CUSTODY_MISMATCH",
+      "fixture_id": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0",
+      "source_relative_path": "SUPPLY_CHAIN_CUSTODY_MISMATCH_GUARD_FIXTURE_v0/synthetic_release_manifest_v0.json",
+      "sha256": "7542D6A7FCC05519F87BE427697B69E44DA4D8C73010534E58761E009DC5C515",
+      "byte_length": 768,
+      "role": "synthetic_fixture_material",
+      "status_tag": "source_reference_hash_recorded_not_packaged",
+      "exists_in_build_workspace": true
+    }
+  ],
+  "missing_expected_artifacts": [],
+  "non_claim": "Source manifest custody does not validate domain performance, runtime behavior, Gate, admissibility, receipt, replay, E1, certification, legal authority, deployment readiness, or promotion."
+}
