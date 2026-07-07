@@ -4,3 +4,13 @@
 node_modules/
 .next/
 .DS_Store
+
+# Neverthought private/hold artifacts
+_private/
+raw_lab_traces/
+source_packets/
+*.local.*
+*.cache
+*.tmp
+.DS_Store
+Thumbs.db
